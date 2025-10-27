@@ -405,15 +405,15 @@ local function setup(configs)
 
         -- barbar
         BufferVisibleTarget = { fg = colors.red },
-        BufferTabpages = { fg = colors.nontext, bg = colors.black, bold = true },
-        BufferTabpageFill = { fg = colors.nontext, bg = colors.black },
+        BufferTabpages = { fg = colors.nontext, bg = colors.menu, bold = true },
+        BufferTabpageFill = { fg = colors.nontext, bg = colors.menu },
         BufferCurrentSign = { fg = colors.purple },
         BufferCurrentTarget = { fg = colors.red },
-        BufferInactive = { fg = colors.comment, bg = colors.black, italic = true },
-        BufferInactiveIndex = { fg = colors.nontext, bg = colors.black, italic = true },
-        BufferInactiveMod = { fg = colors.yellow, bg = colors.black, italic = true },
-        BufferInactiveSign = { fg = colors.nontext, bg = colors.black, italic = true },
-        BufferInactiveTarget = { fg = colors.red, bg = colors.black, bold = true },
+        BufferInactive = { fg = colors.comment, bg = colors.visual, italic = true },
+        BufferInactiveIndex = { fg = colors.nontext, bg = colors.menu, italic = true },
+        BufferInactiveMod = { fg = colors.yellow, bg = colors.menu, italic = true },
+        BufferInactiveSign = { fg = colors.nontext, bg = colors.menu, italic = true },
+        BufferInactiveTarget = { fg = colors.red, bg = colors.menu, bold = true },
 
         -- Compe
         CompeDocumentation = { link = "Pmenu" },
@@ -529,8 +529,8 @@ local function setup(configs)
         RainbowDelimiterCyan = { fg = colors.fg },
 
         -- mini.indentscope
-        MiniIndentscopeSymbol = { fg = "#B5629B" },
-        MiniIndentscopeSymbolOff = { fg = "#B5629B" },
+        MiniIndentscopeSymbol = { fg = colors.bright_magenta },
+        MiniIndentscopeSymbolOff = { fg = colors.bright_magenta },
 
         -- mini.icons
         MiniIconsAzure = { fg = colors.bright_cyan },
@@ -543,15 +543,15 @@ local function setup(configs)
         MiniIconsYellow = { fg = colors.yellow },
 
         -- mini.statusline
-        MiniStatuslineModeNormal = { fg = colors.black, bg = colors.purple, bold = true },
-        MiniStatuslineModeInsert = { fg = colors.black, bg = colors.green, bold = true },
-        MiniStatuslineModeVisual = { fg = colors.black, bg = colors.pink, bold = true },
-        MiniStatuslineModeReplace = { fg = colors.black, bg = colors.yellow, bold = true },
-        MiniStatuslineModeCommand = { fg = colors.black, bg = colors.cyan, bold = true },
+        MiniStatuslineModeNormal = { fg = colors.bright_white, bg = colors.purple, bold = true },
+        MiniStatuslineModeInsert = { fg = colors.bright_white, bg = colors.green, bold = true },
+        MiniStatuslineModeVisual = { fg = colors.bright_white, bg = colors.pink, bold = true },
+        MiniStatuslineModeReplace = { fg = colors.bright_white, bg = colors.yellow, bold = true },
+        MiniStatuslineModeCommand = { fg = colors.bright_white, bg = colors.cyan, bold = true },
         MiniStatuslineInactive = { fg = colors.fg, bg = colors.visual, bold = true },
-        MiniStatuslineDevinfo = { fg = colors.purple, bg = colors.black },
-        MiniStatuslineFilename = { fg = colors.white, bg = colors.black },
-        MiniStatuslineFileinfo = { fg = colors.purple, bg = colors.black },
+        MiniStatuslineDevinfo = { fg = colors.purple, bg = colors.menu },
+        MiniStatuslineFilename = { fg = colors.fg, bg = colors.menu },
+        MiniStatuslineFileinfo = { fg = colors.purple, bg = colors.menu },
 
         -- mini.files
         MiniFilesNormal = { fg = colors.fg, bg = colors.menu },
@@ -561,7 +561,7 @@ local function setup(configs)
         MiniFilesDirectory = { fg = colors.fg },
         MiniFilesFile = { fg = colors.fg },
         MiniFilesTitle = { fg = colors.fg },
-        MiniFilesTitleFocused = { fg = colors.yellow },
+        MiniFilesTitleFocused = { fg = colors.purple },
 
         -- goolord/alpha-nvim
         AlphaHeader = { fg = colors.purple },
@@ -605,9 +605,9 @@ local function setup(configs)
         DapUIWinSelect = { fg = colors.bright_cyan, bold = true },
 
         -- Notify
-        NotifyInfoIcon = { fg = colors.green },
-        NotifyInfoTitle = { fg = colors.green },
-        NotifyInfoBorder = { fg = "#2C453F" },
+        NotifyInfoIcon = { fg = colors.cyan },
+        NotifyInfoTitle = { fg = colors.cyan },
+        NotifyInfoBorder = { fg = colors.bright_cyan },
         NotifyErrorIcon = { fg = colors.red },
         NotifyErrorTitle = { fg = colors.red },
         NotifyErrorBorder = { fg = "#DD6E6B" },
