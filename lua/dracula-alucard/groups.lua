@@ -548,6 +548,7 @@ local function setup(configs)
         MiniStatuslineModeVisual = { fg = colors.bright_white, bg = colors.pink, bold = true },
         MiniStatuslineModeReplace = { fg = colors.bright_white, bg = colors.yellow, bold = true },
         MiniStatuslineModeCommand = { fg = colors.bright_white, bg = colors.cyan, bold = true },
+        MiniStatuslineModeOther = { fg = colors.bright_white, bg = colors.orange, bold = true },
         MiniStatuslineInactive = { fg = colors.fg, bg = colors.visual, bold = true },
         MiniStatuslineDevinfo = { fg = colors.purple, bg = colors.menu },
         MiniStatuslineFilename = { fg = colors.fg, bg = colors.menu },
